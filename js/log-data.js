@@ -2,11 +2,18 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Transaction Reconciliation Engine (ledger ↔ gateway ↔ bank)",
-  link: "https://github.com/Rahman17309/transaction-reconciliation-engine",
-  day: 6, of: 7,
-  next: "Day 7: final README, interview Q&A, fresh-clone check and the project-complete post",
+  link: "https://rahman17309.github.io/work/reconciliation-engine.html",
+  day: 7, of: 7,
+  next: "Complete. Next week (30 Nov–6 Dec): e-commerce analytics on the Olist public dataset",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-11-29", tag: "Reconciliation · Day 7", title: "Project complete: fresh-clone check and final write-up",
+    items: ["Fresh clone, new environment, newer libraries (pandas 3.1, DuckDB 2.0): the whole pipeline rebuilds in about 2½ minutes and 40 of 40 result files reproduce",
+            "New verify_rebuild.py compares every data file and notebook output with the committed version (12 significant digits, never half a paisa) and catches a one-paisa edit",
+            "Final README answers the controller's four questions with numbers; LEARNING.md closes with project-level interview Q&A"],
+    link: "https://github.com/Rahman17309/transaction-reconciliation-engine",
+  },
   {
     date: "2026-11-28", tag: "Reconciliation · Day 6", title: "What the exceptions are worth: ₹ impact and a ranked action list",
     items: ["₹6.71 L of cash to recover this close; 95.7% of it is one payout the gateway held for 11 days",
