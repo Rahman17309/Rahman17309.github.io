@@ -165,9 +165,22 @@
         </div>
 
         <div class="cards" id="cards">
+          <article class="pcard glass reveal" data-cat="analytics" data-more="Three-way month-end reconciliation for an online retailer: ERP ledger, payment gateway and bank statement. A logged cleaning pipeline (18 rules, 19 validation checks), a DuckDB SQL engine (rule cascade with FULL OUTER JOIN and ordered CASE, fee audit with LAG(), many-to-one payout rebuilds, a 619-item exception register and a cash bridge), scored against labelled ground truth at 100% precision and 99.90% recall and rerun on 20 unseen months. Sized in rupees: ₹6.71 L to recover, a 1.04% revenue overstatement against materiality, and ₹81k a year of fees above contract. Four-page dashboard tied out to the engine before publishing.">
+            <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/recon.jpg" alt="" loading="lazy" width="1200" height="750">
+              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+            <div class="pcard__body">
+              <p class="pcard__kicker">Finance · Reconciliation · SQL</p>
+              <h3><a href="work/reconciliation-engine.html">Transaction Reconciliation Engine</a></h3>
+              <p>Matched ERP, gateway and bank in SQL, explained a ₹15.41 L gap to the rupee and turned 24k rows into a short, owned exception list.</p>
+              <ul class="kpis"><li><b>₹0.00</b> unexplained</li><li><b>99.90%</b> recall, 100% precision</li></ul>
+              <ul class="tags"><li>SQL</li><li>DuckDB</li><li>Python</li><li>Plotly</li></ul>
+              <div class="pcard__links"><a class="pcard__case" href="work/reconciliation-engine.html">Read case study →</a><a href="https://github.com/Rahman17309/transaction-reconciliation-engine" target="_blank" rel="noopener">Code ↗</a></div>
+            </div>
+          </article>
+
           <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian retailer: P&amp;L, budget variance, receivables and cash flow across FY25–FY26. Star schema with 4 fact and 6 dimension tables, a fiscal-year date table and 48 DAX measures (time intelligence, USERELATIONSHIP for cash flow, ageing buckets). Root-caused a profit drop despite +10% revenue to South-region COGS and H2 marketing overspend, and sized the fixes at about ₹6 Cr a year. Saved as PBIP/TMDL so every change is tracked in Git.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/finance-cfo.jpg" alt="" loading="lazy" width="1200" height="750">
-              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+              <span class="pcard__qv" aria-hidden="true">Quick view</span></button>
             <div class="pcard__body">
               <p class="pcard__kicker">Finance · Power BI</p>
               <h3><a href="work/finance-cfo-dashboard.html">Finance / CFO Dashboard</a></h3>
@@ -581,7 +594,7 @@ ORDER BY priority;</code></pre></div>
   <script src="js/main.js?v=9"></script>
   <script src="js/interact.js?v=9"></script>
   <script src="js/chat.js?v=12"></script>
-  <script src="js/log-data.js?v=19"></script>
+  <script src="js/log-data.js?v=20"></script>
   <script src="js/extras.js?v=9"></script>
   <script data-goatcounter="https://rahman17309.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
