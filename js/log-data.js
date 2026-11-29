@@ -8,6 +8,13 @@ window.BUILD_NOW = {
 };
 window.BUILD_LOG = [
   {
+    date: "2026-11-29", tag: "Power BI · Retail", title: "Sales & Profitability Dashboard shipped",
+    items: ["Star schema (2 facts, 4 dims) over 153k order lines and monthly stock snapshots; fiscal-year date table and 57 DAX measures",
+            "Found why profit fell 25.3% while net revenue grew 13.4%: 30%+ discount lines run at −10.6% margin (−₹54.1 L), Fashion returns 26.7% of sales",
+            "Inventory page: ₹99.5 L of over-bought stock at 660 days of cover and 9 dead SKUs; fixes sized at ≈₹1.1 Cr a year"],
+    link: "https://github.com/Rahman17309/Sales-Profitability-Dashboard-PowerBI",
+  },
+  {
     date: "2026-11-29", tag: "Reconciliation · Day 7", title: "Project complete: fresh-clone check and final write-up",
     items: ["Fresh clone, new environment, newer libraries (pandas 3.1, DuckDB 2.0): the whole pipeline rebuilds in about 2½ minutes and 40 of 40 result files reproduce",
             "New verify_rebuild.py compares every data file and notebook output with the committed version (12 significant digits, never half a paisa) and catches a one-paisa edit",

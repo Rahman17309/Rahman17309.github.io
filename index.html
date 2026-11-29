@@ -94,7 +94,7 @@
       <div class="stat glass reveal"><b><span class="count" data-to="3">3</span>+</b><span>years in data &amp; business analysis</span></div>
       <div class="stat glass reveal"><b>Amazon</b><span>Business Analyst, Seller Flex &amp; Transparency</span></div>
       <div class="stat glass reveal"><b><span class="count" data-to="60">60</span>%</b><span>less manual reporting via automation</span></div>
-      <div class="stat glass reveal"><b><span class="count" data-to="7">7</span></b><span>public analytics projects on GitHub</span></div>
+      <div class="stat glass reveal"><b><span class="count" data-to="8">8</span></b><span>public analytics projects on GitHub</span></div>
     </section>
 
     <!-- ABOUT -->
@@ -165,6 +165,19 @@
         </div>
 
         <div class="cards" id="cards">
+          <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian omnichannel retailer (website, app, marketplace) across FY25–FY26. Star schema with 2 fact and 4 dimension tables over 153k order lines and monthly stock snapshots, a fiscal-year date table and 57 DAX measures (contribution margin after shipping, fees and returns; semi-additive stock with LASTDATE; days of cover with DATESINPERIOD; excess and dead stock with SUMX). Found that 30%+ discounts run at a −10.6% margin, Fashion returns 26.7% of sales and over-bought stock sits at 660 days of cover; sized the fixes at about ₹1.1 Cr a year. Key numbers checked in DAX query view against pandas to the paisa.">
+            <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/sales-profitability.jpg" alt="" loading="lazy" width="1200" height="750">
+              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+            <div class="pcard__body">
+              <p class="pcard__kicker">Retail · Power BI</p>
+              <h3><a href="work/sales-profitability-dashboard.html">Sales &amp; Profitability Dashboard</a></h3>
+              <p>Sales grew 13% but profit fell 25%. Traced it to deep discounts, Fashion returns and over-bought stock, and sized each fix in ₹.</p>
+              <ul class="kpis"><li><b>₹1.1 Cr/yr</b> profit opportunity</li><li><b>57</b> DAX measures</li></ul>
+              <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Star schema</li></ul>
+              <div class="pcard__links"><a class="pcard__case" href="work/sales-profitability-dashboard.html">Read case study →</a><a href="https://github.com/Rahman17309/Sales-Profitability-Dashboard-PowerBI" target="_blank" rel="noopener">Code ↗</a></div>
+            </div>
+          </article>
+
           <article class="pcard glass reveal" data-cat="analytics" data-more="Three-way month-end reconciliation for an online retailer: ERP ledger, payment gateway and bank statement. A logged cleaning pipeline (18 rules, 19 validation checks), a DuckDB SQL engine (rule cascade with FULL OUTER JOIN and ordered CASE, fee audit with LAG(), many-to-one payout rebuilds, a 619-item exception register and a cash bridge), scored against labelled ground truth at 100% precision and 99.90% recall and rerun on 20 unseen months. Sized in rupees: ₹6.71 L to recover, a 1.04% revenue overstatement against materiality, and ₹81k a year of fees above contract. Four-page dashboard tied out to the engine before publishing.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/recon.jpg" alt="" loading="lazy" width="1200" height="750">
               <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
@@ -593,8 +606,8 @@ ORDER BY priority;</code></pre></div>
   <script src="js/loader.js?v=9"></script>
   <script src="js/main.js?v=9"></script>
   <script src="js/interact.js?v=9"></script>
-  <script src="js/chat.js?v=12"></script>
-  <script src="js/log-data.js?v=20"></script>
+  <script src="js/chat.js?v=13"></script>
+  <script src="js/log-data.js?v=21"></script>
   <script src="js/extras.js?v=9"></script>
   <script data-goatcounter="https://rahman17309.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
