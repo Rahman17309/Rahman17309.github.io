@@ -1,12 +1,19 @@
 // Build log: newest first. Add one entry per working day.
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
-  project: "Transaction Reconciliation Engine (ledger ↔ gateway ↔ bank)",
-  link: "https://rahman17309.github.io/work/reconciliation-engine.html",
-  day: 7, of: 7,
-  next: "Complete. Next week (30 Nov–6 Dec): e-commerce analytics on the Olist public dataset",
+  project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
+  link: "https://github.com/Rahman17309",
+  day: 1, of: 7,
+  next: "Tue: EDA and first findings (growth, late deliveries by state and seller, review scores)",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-11-30", tag: "Olist · Day 1", title: "Olist e-commerce: problem, verified data and a logged cleaning pipeline",
+    items: ["New week: ~100k real Olist marketplace orders across 9 tables; five questions from marketplace ops on growth, delivery, reviews, sellers and retention",
+            "Pinned, SHA-256-verified download; 32 logged cleaning rules (flag, don't drop), 23 of 23 validation checks pass, counts re-derived in DuckDB SQL",
+            "Baseline for Jan 2017 – Aug 2018: 99,092 orders, R$13.54 M GMV, 6.79% of delivered orders late, median delivery 10.2 days"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-11-29", tag: "Power BI · Retail", title: "Sales & Profitability Dashboard shipped",
     items: ["Star schema (2 facts, 4 dims) over 153k order lines and monthly stock snapshots; fiscal-year date table and 57 DAX measures",
