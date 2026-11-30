@@ -2,7 +2,7 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
-  link: "https://github.com/Rahman17309",
+  link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
   day: 1, of: 7,
   next: "Tue: EDA and first findings (growth, late deliveries by state and seller, review scores)",
 };
@@ -12,7 +12,7 @@ window.BUILD_LOG = [
     items: ["New week: ~100k real Olist marketplace orders across 9 tables; five questions from marketplace ops on growth, delivery, reviews, sellers and retention",
             "Pinned, SHA-256-verified download; 32 logged cleaning rules (flag, don't drop), 23 of 23 validation checks pass, counts re-derived in DuckDB SQL",
             "Baseline for Jan 2017 – Aug 2018: 99,092 orders, R$13.54 M GMV, 6.79% of delivered orders late, median delivery 10.2 days"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
   },
   {
     date: "2026-11-29", tag: "Power BI · Retail", title: "Sales & Profitability Dashboard shipped",
