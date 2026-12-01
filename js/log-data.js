@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
   link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 1, of: 7,
-  next: "Tue: EDA and first findings (growth, late deliveries by state and seller, review scores)",
+  day: 2, of: 7,
+  next: "Wed: SQL deep-dive (seller scorecard, which delivery leg causes lateness, cohorts)",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-01", tag: "Olist · Day 2", title: "EDA: late deliveries drive most of the 1-star reviews",
+    items: ["Jan–Aug 2018 vs 2017: orders +135%, GMV +138%, average order value flat at R$137, so growth was volume",
+            "On-time orders average 4.29★ with 6.6% 1-star; 8–14 days late averages 1.67★ with 70.6% 1-star. Late orders are 6.68% of deliveries but 36.82% of 1-star reviews",
+            "Lateness peaks at 19.0% (Mar 2018) and is worst in MA (17.5%) and RJ (12.1%) vs SP 4.5%; top 10% of sellers make 67.4% of GMV; only 3.06% of customers buy twice"],
+    link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
+  },
   {
     date: "2026-11-30", tag: "Olist · Day 1", title: "Olist e-commerce: problem, verified data and a logged cleaning pipeline",
     items: ["New week: ~100k real Olist marketplace orders across 9 tables; five questions from marketplace ops on growth, delivery, reviews, sellers and retention",
