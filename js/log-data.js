@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
   link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 2, of: 7,
-  next: "Wed: SQL deep-dive (seller scorecard, which delivery leg causes lateness, cohorts)",
+  day: 3, of: 7,
+  next: "Thu: statistics — the effect of late delivery on review score, controlling for state, category and seller",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-02", tag: "Olist · Day 3", title: "SQL deep-dive: the carrier leg, one bad lane and a seller watchlist",
+    items: ["Split every delivery into three legs: 87% of the extra time on late orders is carrier transit, 13% the seller handoff, under 1% payment approval",
+            "SP → RJ is 8.5% of orders but 17.6% of late ones (14.3% late); a seller scorecard with Wilson and Bayesian guards flags 78 of 412 sellers who carry 31.4% of late orders, including 4 of the top 5 by GMV",
+            "29.4% of “repeat customers” were split baskets placed within 24 hours; the true return rate is 2.16%, and a late first order’s effect on it is borderline (p = 0.066)"],
+    link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
+  },
   {
     date: "2026-12-01", tag: "Olist · Day 2", title: "EDA: late deliveries drive most of the 1-star reviews",
     items: ["Jan–Aug 2018 vs 2017: orders +135%, GMV +138%, average order value flat at R$137, so growth was volume",
