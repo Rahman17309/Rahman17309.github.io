@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
   link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 3, of: 7,
-  next: "Thu: statistics — the effect of late delivery on review score, controlling for state, category and seller",
+  day: 4, of: 7,
+  next: "Fri: one-page operations dashboard — delivery KPIs, the SP → RJ lane, the seller watchlist and the review penalty",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-03", tag: "Olist · Day 4", title: "Statistics: the 2-star penalty is the lateness, not the customer",
+    items: ["Late orders differ before they ship (peak months, Rio, cross-state), so I controlled for month, geography, category, basket, promised time and seller fixed effects: −1.94 stars (95% CI −1.99 to −1.89), 96% of the raw gap; a matched comparison gives −1.92",
+            "Dose-response after controls: −0.82 stars at 1–3 days late, −2.38 at 8–14; lateness accounts for 2,984 of 9,313 1-star reviews (32.0%)",
+            "74.5% of late orders were reviewed before the parcel arrived; a power check shows the repeat-purchase test could only detect a ~30% drop, so that gap is under-powered, not zero"],
+    link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
+  },
   {
     date: "2026-12-02", tag: "Olist · Day 3", title: "SQL deep-dive: the carrier leg, one bad lane and a seller watchlist",
     items: ["Split every delivery into three legs: 87% of the extra time on late orders is carrier transit, 13% the seller handoff, under 1% payment approval",
