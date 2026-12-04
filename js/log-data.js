@@ -8,8 +8,8 @@ window.BUILD_NOW = {
 };
 window.BUILD_LOG = [
   {
-    date: "2026-12-04", tag: "Olist · Day 5", title: "Operations dashboard: four pages, every number tied out",
-    items: ["Four-page dashboard (overview with month and state slicers, routes, seller watchlist, categories) built from DuckDB marts; the slicers re-aggregate a 6,592-row additive cube, so every combination is exact",
+    date: "2026-12-04", tag: "Olist · Day 5", title: "Interactive delivery report: click the map, the timeline or a route to filter",
+    items: ["A d3 report in four chapters: brush the monthly timeline, click a state on a Brazil tile map or a cell in the route matrix, and the KPIs recalculate from a 6,592-row additive cube, so every combination is exact",
             "9 tie-out checks must pass before the page is written: 99,092 orders, R$13.54 M GMV, 6.79% late, 36.82% of 1-stars from late orders, 78 watchlist sellers",
             "What it shows: monthly late rate and review score move together (r = −0.92), 4 of 408 routes make half of all late orders, and office furniture scores 3.77★ even when delivered on time"],
     link: "https://rahman17309.github.io/work/olist-dashboard.html",
