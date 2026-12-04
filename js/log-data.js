@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
   link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 4, of: 7,
-  next: "Fri: one-page operations dashboard — delivery KPIs, the SP → RJ lane, the seller watchlist and the review penalty",
+  day: 5, of: 7,
+  next: "Sat: R$ impact sizing of the carrier, seller and “revised date” levers, recommendations report and case study",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-04", tag: "Olist · Day 5", title: "Operations dashboard: four pages, every number tied out",
+    items: ["Four-page dashboard (overview with month and state slicers, routes, seller watchlist, categories) built from DuckDB marts; the slicers re-aggregate a 6,592-row additive cube, so every combination is exact",
+            "9 tie-out checks must pass before the page is written: 99,092 orders, R$13.54 M GMV, 6.79% late, 36.82% of 1-stars from late orders, 78 watchlist sellers",
+            "What it shows: monthly late rate and review score move together (r = −0.92), 4 of 408 routes make half of all late orders, and office furniture scores 3.77★ even when delivered on time"],
+    link: "https://rahman17309.github.io/work/olist-dashboard.html",
+  },
   {
     date: "2026-12-03", tag: "Olist · Day 4", title: "Statistics: the 2-star penalty is the lateness, not the customer",
     items: ["Late orders differ before they ship (peak months, Rio, cross-state), so I controlled for month, geography, category, basket, promised time and seller fixed effects: −1.94 stars (95% CI −1.99 to −1.89), 96% of the raw gap; a matched comparison gives −1.92",
