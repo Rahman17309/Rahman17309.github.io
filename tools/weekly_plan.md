@@ -29,7 +29,7 @@ The daily 10:40 IST run reads this file to know what to build. Update the **Stat
 - **Tue:** EDA and first findings.
 - **Wed:** SQL deep-dive.
 - **Thu:** core method (test, model or forecast) with proper validation.
-- **Fri:** dashboard.
+- **Fri:** dashboard, built to this week's row in **Dashboard design** below. Every project gets a new look.
 - **Sat:** ₹ impact sizing, recommendations report, case-study page on the portfolio.
 - **Sun:** final README, LEARNING.md interview Q&A, fresh-clone check, results post draft.
 
@@ -38,3 +38,49 @@ The daily 10:40 IST run reads this file to know what to build. Update the **Stat
 - Every number in a README, post or page must come from code output in the repo.
 - Portfolio: add a build-log entry daily (`js/log-data.js`); on Sunday add a project card and case study (`tools/build_cases.py`).
 - LinkedIn: draft daily posts for Rahman's approval; never post without his explicit OK.
+
+## Dashboard design: a new look every week
+
+Rahman's rule (4 Dec 2026): each project's dashboard must look like it was designed for that project, not
+generated from a template. The Friday run follows this week's row below and these rules.
+
+**Before building**
+- Open the dashboards already published (`work/*-dashboard.html`) and the row for this week. Do not copy CSS,
+  layout or chart code from an earlier project; start the page fresh.
+- Self-host the fonts (npm `@fontsource/<font>`, inline the woff2 as base64) and the chart library (npm, inline
+  the minified file), so the page is one file with no external requests.
+
+**What must change week to week:** layout model, typography (1–2 fonts, never the same pair twice), a palette
+taken from the domain, chart library, and one signature interaction that suits the data.
+
+**Avoid (these make a page look machine-made):** grids of identical KPI cards with coloured left borders;
+uppercase micro-labels everywhere; "Reading this page" / "Key insights" boxes; library default colours and
+fonts; dual axes where a direct label would do; titles like "Overview" or "Dashboard"; em dashes and stock
+phrases in the copy. Headlines state the finding. Labels sit on the data rather than in far-away legends.
+
+**Always keep:** every number computed from the marts, tie-out checks before the page is written, works at
+390 px wide with no sideways scroll, and a screenshot script that fails on JavaScript errors.
+
+| Week | Project | Design direction | Type | Chart library | Signature interaction | Status |
+|---|---|---|---|---|---|---|
+| 1 | Reconciliation | Power BI-style tabbed finance report, navy and teal | Segoe UI / system | Plotly | slicers + exception register with CSV export | used |
+| 2 | Olist | Editorial "field report": warm paper, serif headlines, green / ochre / terracotta | Fraunces + IBM Plex Sans | d3 | brushable timeline, Brazil tile map and route matrix that cross-filter | used |
+| 3 | Customer retention | Lab notebook: off-white, monochrome with one cobalt accent, dense small multiples | IBM Plex Mono + Source Serif 4 | Observable Plot | hover a cohort to highlight it in every chart; click an RFM segment to list its customers | |
+| 4 | SQL case study | Query console: dark IDE-style theme, question list on the left, answer on the right | JetBrains Mono + Manrope | Vega-Lite | pick one of the 20 questions; toggle chart / table / the SQL itself | |
+| 5 | Forecasting | Planning cockpit: deep navy, wide fan chart as the hero | Space Grotesk + Inter Tight | ECharts | scenario sliders and a backtest-window scrubber | |
+| 6 | Fraud monitoring | Investigation board: cool grey, red alerts, case-file cards | Archivo + Archivo Narrow | d3-force | click an account to expand its linked network; triage the alert queue | |
+| 7 | Marketing ROI | Agency client deck: bold colour blocks, very large numbers | DM Serif Display + DM Sans | ECharts (Sankey) | budget reallocation sliders with projected ROAS | |
+| 8 | A/B testing | Swiss minimal: white, strict grid, black type, one signal colour | Space Grotesk | Chart.js | live sample-size and power calculator; posterior slider | |
+| 9 | Financial KPIs | Salmon-paper financial newspaper | Libre Franklin + Libre Caslon Text | Vega-Lite | alert feed timeline; editable alert thresholds | |
+| 10 | Executive BI | Print-first board one-pager (A4 landscape), crisp and sparse | Public Sans | Observable Plot | small multiples that open a detail panel | |
+| 11 | Churn prediction | SaaS product screen: customer health app | Plus Jakarta Sans | Chart.js | look up a customer and see their risk drivers | |
+| 12 | CLV | Investor memo: dark green on cream, distribution-first | Newsreader + Work Sans | Plotly (custom theme) | discount-rate and horizon sliders | |
+| 13 | Real-time ops | Ops wallboard: dark, status lights, live stream | Barlow Condensed + Barlow | uPlot + canvas | simulated live feed with pause / replay | |
+| 14 | Workforce | People report: soft pastels, rounded type, calendar heatmaps | Nunito + Literata | Vega-Lite | team picker; calendar heatmap drill-down | |
+| 15 | Pricing | Pricing lab: interactive demand curve as the hero | Sora + IBM Plex Mono | plain SVG | price slider showing volume, revenue and margin | |
+| 16 | Inventory | Warehouse floor: ABC/XYZ 3×3 matrix as the navigation | Rubik + Rubik Mono One (headings only) | ECharts | click a matrix cell; safety-stock sliders | |
+| 17 | Customer journey | Transit map: journeys drawn as lines and stations | Overpass + Overpass Mono | d3 (Sankey) | click a step to see the paths through it | |
+
+After building, write "used" in the Status column. If a direction no longer suits the data, pick a new one that
+differs from every "used" row and record it here.
+
