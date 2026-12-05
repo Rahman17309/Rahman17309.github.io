@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
   link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 5, of: 7,
-  next: "Sat: R$ impact sizing of the carrier, seller and “revised date” levers, recommendations report and case study",
+  day: 6, of: 7,
+  next: "Sun: final README, project-level interview Q&A, fresh-clone rebuild check and the results post",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-05", tag: "Olist · Day 6", title: "What fixing late delivery is worth, and what to do first",
+    items: ["Sized three levers on the last 12 months with targets from Olist's own data: sellers handing over by the shipping limit, SP → RJ at the median São Paulo lane, peak months at off-peak reliability. Together: 3,392 of 5,762 late orders (58.9%) and 1,609 1-star reviews a year, late rate 7.76% → 3.19%",
+            "Poisson bootstrap (300 draws over orders and model coefficients) for the intervals; overlap between levers removed per month × lane cell (adding them naively would claim 3,908)",
+            "Honest R$: repeat purchases are worth only ~R$1,579 a year, so the case is the rating; on SP → RJ every R$1 per parcel costs ~R$21 per 1-star avoided. Ranked report + case study published"],
+    link: "https://rahman17309.github.io/work/olist-ecommerce-analytics.html",
+  },
   {
     date: "2026-12-04", tag: "Olist · Day 5", title: "Interactive delivery report: click the map, the timeline or a route to filter",
     items: ["A d3 report in four chapters: brush the monthly timeline, click a state on a Brazil tile map or a cell in the route matrix, and the KPIs recalculate from a 6,592-row additive cube, so every combination is exact",
