@@ -2,11 +2,18 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
-  link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
-  day: 6, of: 7,
-  next: "Sun: final README, project-level interview Q&A, fresh-clone rebuild check and the results post",
+  link: "https://rahman17309.github.io/work/olist-ecommerce-analytics.html",
+  day: 7, of: 7,
+  next: "Complete. Next week (7–13 Dec): customer retention with cohorts, RFM segmentation and churn signals",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-06", tag: "Olist · Day 7", title: "Project complete: a fresh-clone check that caught a real problem",
+    items: ["Rebuilt from a fresh clone in a new environment (pandas 3.0, DuckDB 2.0): download, hash check, cleaning, dashboard, impact and six notebooks in about 2 minutes",
+            "The check failed at first: the bootstrap was seeded but DuckDB returned rows in a different order each run, so the intervals moved (lever A 1,131–1,261 vs 1,124–1,278). Sorting on order id fixed it; now 26 of 26 results reproduce and all 10 CSVs are byte-identical",
+            "Final README answers the five business questions with numbers; LEARNING.md closes with project-level interview Q&A"],
+    link: "https://github.com/Rahman17309/olist-ecommerce-analytics",
+  },
   {
     date: "2026-12-05", tag: "Olist · Day 6", title: "What fixing late delivery is worth, and what to do first",
     items: ["Sized three levers on the last 12 months with targets from Olist's own data: sellers handing over by the shipping limit, SP → RJ at the median São Paulo lane, peak months at off-peak reliability. Together: 3,392 of 5,762 late orders (58.9%) and 1,609 1-star reviews a year, late rate 7.76% → 3.19%",
