@@ -7,7 +7,7 @@ The daily 10:40 IST run reads this file to know what to build. Update the **Stat
 |---|---|---|---|---|---|
 | 0 | 20–22 Nov 2026 | Product Funnel & Conversion Optimization | product-funnel-conversion-analytics | Funnel CRO | ✅ Done |
 | 1 | 23–29 Nov 2026 | Transaction Reconciliation Engine (bank vs ledger vs payment gateway, matching rules, exception reporting, Power BI-style dashboard) | transaction-reconciliation-engine | Reconciliation | ✅ Done |
-| 2 | 30 Nov–6 Dec 2026 | E-commerce Analytics on the Olist public dataset (sales, delivery, reviews, sellers) | olist-ecommerce-analytics | Sales performance | Planned |
+| 2 | 30 Nov–6 Dec 2026 | E-commerce Analytics on the Olist public dataset (sales, delivery, reviews, sellers) | olist-ecommerce-analytics | Sales performance | ✅ Done |
 | 3 | 7–13 Dec 2026 | Customer Retention: cohorts, RFM segmentation and churn signals | customer-retention-cohort-rfm | Cohort analysis | Planned |
 | 4 | 14–20 Dec 2026 | Advanced SQL Case Study (warehouse-style schema, 20+ business questions) | sql-business-case-study | Data warehouse / ETL basics | Planned |
 | 5 | 21–27 Dec 2026 | Revenue & Demand Forecasting (baseline vs ETS vs Prophet, backtesting) | revenue-demand-forecasting | Revenue forecasting | Planned |
