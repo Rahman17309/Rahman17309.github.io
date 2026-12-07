@@ -8,6 +8,13 @@ window.BUILD_NOW = {
 };
 window.BUILD_LOG = [
   {
+    date: "2026-12-07", tag: "Power BI · Subscriptions", title: "Customer Churn & Retention Dashboard shipped",
+    items: ["Star schema (2 facts, 3 dims) over 500,877 customer-months and 112,901 support tickets; fiscal-year date table and 59 DAX measures",
+            "Found why net adds fell 28% while sign-ups grew 18%: month-to-month churn 5.87% vs 0.89% annual, South month-to-month 9.47% after a rival launched, first-3-month churn 8.06%",
+            "Cohort retention grid, CLV and a DAX churn risk score: 2,434 at-risk customers (₹2.29 Cr a year), 4.1× churn in a back-test; fixes sized at ≈₹2 Cr a year"],
+    link: "https://github.com/Rahman17309/Customer-Churn-Retention-PowerBI",
+  },
+  {
     date: "2026-12-07", tag: "Retention · Day 1", title: "Customer retention: two years of real invoices, and a duplicate week that would have faked loyalty",
     items: ["New week: UCI Online Retail II, 1,067,371 invoice lines from a UK gift-ware wholesaler (Dec 2009 – Dec 2011); five questions from a Head of CRM on retention, segments, churn signals, seasonality and value",
             "Every line on 1–9 Dec 2010 appears twice because both workbook sheets contain those days (22,844 lines, £378,710); 275 invoices were cancelled in full, one an 80,995-unit order. 28 logged rules, 40,301 rows quarantined, 17 of 17 checks pass",
