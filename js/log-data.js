@@ -1,12 +1,19 @@
 // Build log: newest first. Add one entry per working day.
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
-  project: "Olist E-commerce Analytics (sales, delivery, reviews, sellers)",
-  link: "https://rahman17309.github.io/work/olist-ecommerce-analytics.html",
-  day: 7, of: 7,
-  next: "Complete. Next week (7–13 Dec): customer retention with cohorts, RFM segmentation and churn signals",
+  project: "Customer Retention: cohorts, RFM segmentation and churn signals",
+  link: "https://github.com/Rahman17309",
+  day: 1, of: 7,
+  next: "Tuesday: exploratory analysis of repeat buying, first cohort curves and seasonality",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-07", tag: "Retention · Day 1", title: "Customer retention: two years of real invoices, and a duplicate week that would have faked loyalty",
+    items: ["New week: UCI Online Retail II, 1,067,371 invoice lines from a UK gift-ware wholesaler (Dec 2009 – Dec 2011); five questions from a Head of CRM on retention, segments, churn signals, seasonality and value",
+            "Every line on 1–9 Dec 2010 appears twice because both workbook sheets contain those days (22,844 lines, £378,710); 275 invoices were cancelled in full, one an 80,995-unit order. 28 logged rules, 40,301 rows quarantined, 17 of 17 checks pass",
+            "A £ bridge from £19.29m raw to £16.40m of identified customers' net product revenue ties exactly: 5,839 customers, 36,319 orders. 22.77% of lines have no customer ID, rising each November"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-06", tag: "Olist · Day 7", title: "Project complete: a fresh-clone check that caught a real problem",
     items: ["Rebuilt from a fresh clone in a new environment (pandas 3.0, DuckDB 2.0): download, hash check, cleaning, dashboard, impact and six notebooks in about 2 minutes",
