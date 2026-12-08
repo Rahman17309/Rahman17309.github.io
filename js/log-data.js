@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
   link: "https://github.com/Rahman17309",
-  day: 1, of: 7,
-  next: "Tuesday: exploratory analysis of repeat buying, first cohort curves and seasonality",
+  day: 2, of: 7,
+  next: "Wednesday: SQL deep-dive in DuckDB: cohort retention matrix, RFM scores and inter-purchase gaps with window functions",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-08", tag: "Retention · Day 2", title: "EDA: a flat 90-day churn rule would call next Christmas's customers lost",
+    items: ["Kaplan-Meier on 4,861 new customers (censored at the data end): 42.0% reorder by day 90, 70.5% by day 365, median wait 126 days. Gaps measured in order-days, since 9.9% of orders were a second invoice the same day",
+            "Revenue is concentrated (Gini 0.736): 12.8% of customers with 11+ order-days bring 62.3% of revenue; 28.5% bought once and bring 3.8%",
+            "Sep–Nov joiners keep pace for 90 days then stall (61.2% vs 73.2% by day 365, log-rank p = 0.00044); 29.7% of customers silent 90+ days on 1 Sep 2011 ordered again by 9 Dec, and holding frequency fixed, Christmas-leaning buyers came back more"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-07", tag: "Power BI · Subscriptions", title: "Customer Churn & Retention Dashboard shipped",
     items: ["Star schema (2 facts, 3 dims) over 500,877 customer-months and 112,901 support tickets; fiscal-year date table and 59 DAX measures",
