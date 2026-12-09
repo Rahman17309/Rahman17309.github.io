@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
   link: "https://github.com/Rahman17309",
-  day: 2, of: 7,
-  next: "Wednesday: SQL deep-dive in DuckDB: cohort retention matrix, RFM scores and inter-purchase gaps with window functions",
+  day: 3, of: 7,
+  next: "Thursday: churn-signal model (recency, own-rhythm lapse, seasonality) validated out of time against the RFM baseline (AUC 0.801)",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-09", tag: "Retention · Day 3", title: "SQL deep-dive: RFM segments that predict, and a clever feature that lost to a simple one",
+    items: ["Six DuckDB queries (CTEs, FIRST_VALUE, running sums on a zero-filled cohort grid, tie-safe PERCENT_RANK scores, a snapshot-date parameter), each tied back to the clean tables before charting",
+            "Cohorts: 20.9% of new customers order in month 2, falling to 13.9% by month 11 and jumping to 18.4% in month 12 as Christmas buyers return. A new customer is worth £446 in month 0 and £1,512 by month 12",
+            "RFM at 1 Dec 2011: Champions are 16.6% of customers and 69.9% of revenue. Scored on 1 Sep, segments ranked who came back by 9 Dec (87.3% of Champions, 13.4% of Lost; AUC 0.801). Lapse vs each customer's own rhythm ranked worse alone than days since last order (0.643 vs 0.709)"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-08", tag: "Retention · Day 2", title: "EDA: a flat 90-day churn rule would call next Christmas's customers lost",
     items: ["Kaplan-Meier on 4,861 new customers (censored at the data end): 42.0% reorder by day 90, 70.5% by day 365, median wait 126 days. Gaps measured in order-days, since 9.9% of orders were a second invoice the same day",
