@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
   link: "https://github.com/Rahman17309",
-  day: 3, of: 7,
-  next: "Thursday: churn-signal model (recency, own-rhythm lapse, seasonality) validated out of time against the RFM baseline (AUC 0.801)",
+  day: 4, of: 7,
+  next: "Friday: a lab-notebook dashboard (Observable Plot) with cohort small multiples, RFM segments and the ranked churn-risk list",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-10", tag: "Retention · Day 4", title: "Churn model: 15 features barely beat RFM, until I ranked by money instead of risk",
+    items: ["Point-in-time features in DuckDB at 15 monthly snapshots, with a purge gap so no training label overlaps the test window; model family chosen on a validation snapshot, test (1 Sep 2011) scored once",
+            "Out of time, logistic regression vs the RFM score sum among active customers: AUC 0.771 vs 0.765 (paired bootstrap +0.006, CI 0.000 to 0.011); gradient-boosted trees 0.763. Honest verdict: RFM was most of the answer",
+            "Ranked by risk × 12-month spend, the riskiest 20% hold 48.9% of churners' spend, against 10.8% for risk alone. Calibration was off in the gift season (44.2% predicted vs 55.3%), so seasonal windows get sized on observed rates"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-09", tag: "Retention · Day 3", title: "SQL deep-dive: RFM segments that predict, and a clever feature that lost to a simple one",
     items: ["Six DuckDB queries (CTEs, FIRST_VALUE, running sums on a zero-filled cohort grid, tie-safe PERCENT_RANK scores, a snapshot-date parameter), each tied back to the clean tables before charting",
