@@ -2,11 +2,18 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
-  link: "https://github.com/Rahman17309",
-  day: 4, of: 7,
-  next: "Friday: a lab-notebook dashboard (Observable Plot) with cohort small multiples, RFM segments and the ranked churn-risk list",
+  link: "https://rahman17309.github.io/work/retention-dashboard.html",
+  day: 5, of: 7,
+  next: "Saturday: £ sizing of a targeted win-back programme against contacting everyone, recommendations report and case study",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-11", tag: "Retention · Day 5", title: "A lab-notebook dashboard: follow one cohort through every chart",
+    items: ["One self-contained page (Observable Plot, IBM Plex Mono + Source Serif 4, no external requests): retention curves, 23 small multiples, a cohort heatmap and revenue per customer. Hover a cohort anywhere and it lights up in all four; Nov 2010 is weak in months 2 to 10 and then has the best month 12 (25.1%)",
+            "Click an RFM segment to list its customers with churn risk and expected spend lost, and download the list. Champions: 16.6% of customers, 69.9% of 12-month net revenue, 28.4% of the spend at risk",
+            "10 tie-outs gate the build (all 276 cohort cells vs the SQL, £7,989,339.85 of revenue vs the orders table, the 4,250-customer risk list); a headless-browser check fails on JS errors or sideways scroll at 390 px"],
+    link: "https://rahman17309.github.io/work/retention-dashboard.html",
+  },
   {
     date: "2026-12-10", tag: "Retention · Day 4", title: "Churn model: 15 features barely beat RFM, until I ranked by money instead of risk",
     items: ["Point-in-time features in DuckDB at 15 monthly snapshots, with a purge gap so no training label overlaps the test window; model family chosen on a validation snapshot, test (1 Sep 2011) scored once",
