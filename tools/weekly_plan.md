@@ -65,7 +65,7 @@ phrases in the copy. Headlines state the finding. Labels sit on the data rather 
 |---|---|---|---|---|---|---|
 | 1 | Reconciliation | Power BI-style tabbed finance report, navy and teal | Segoe UI / system | Plotly | slicers + exception register with CSV export | used |
 | 2 | Olist | Editorial "field report": warm paper, serif headlines, green / ochre / terracotta | Fraunces + IBM Plex Sans | d3 | brushable timeline, Brazil tile map and route matrix that cross-filter | used |
-| 3 | Customer retention | Lab notebook: off-white, monochrome with one cobalt accent, dense small multiples | IBM Plex Mono + Source Serif 4 | Observable Plot | hover a cohort to highlight it in every chart; click an RFM segment to list its customers | |
+| 3 | Customer retention | Lab notebook: off-white, monochrome with one cobalt accent, dense small multiples | IBM Plex Mono + Source Serif 4 | Observable Plot | hover a cohort to highlight it in every chart; click an RFM segment to list its customers | used |
 | 4 | SQL case study | Query console: dark IDE-style theme, question list on the left, answer on the right | JetBrains Mono + Manrope | Vega-Lite | pick one of the 20 questions; toggle chart / table / the SQL itself | |
 | 5 | Forecasting | Planning cockpit: deep navy, wide fan chart as the hero | Space Grotesk + Inter Tight | ECharts | scenario sliders and a backtest-window scrubber | |
 | 6 | Fraud monitoring | Investigation board: cool grey, red alerts, case-file cards | Archivo + Archivo Narrow | d3-force | click an account to expand its linked network; triage the alert queue | |
