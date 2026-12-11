@@ -19,21 +19,21 @@ window.BUILD_LOG = [
     items: ["Point-in-time features in DuckDB at 15 monthly snapshots, with a purge gap so no training label overlaps the test window; model family chosen on a validation snapshot, test (1 Sep 2011) scored once",
             "Out of time, logistic regression vs the RFM score sum among active customers: AUC 0.771 vs 0.765 (paired bootstrap +0.006, CI 0.000 to 0.011); gradient-boosted trees 0.763. Honest verdict: RFM was most of the answer",
             "Ranked by risk × 12-month spend, the riskiest 20% hold 48.9% of churners' spend, against 10.8% for risk alone. Calibration was off in the gift season (44.2% predicted vs 55.3%), so seasonal windows get sized on observed rates"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/customer-retention-cohort-rfm",
   },
   {
     date: "2026-12-09", tag: "Retention · Day 3", title: "SQL deep-dive: RFM segments that predict, and a clever feature that lost to a simple one",
     items: ["Six DuckDB queries (CTEs, FIRST_VALUE, running sums on a zero-filled cohort grid, tie-safe PERCENT_RANK scores, a snapshot-date parameter), each tied back to the clean tables before charting",
             "Cohorts: 20.9% of new customers order in month 2, falling to 13.9% by month 11 and jumping to 18.4% in month 12 as Christmas buyers return. A new customer is worth £446 in month 0 and £1,512 by month 12",
             "RFM at 1 Dec 2011: Champions are 16.6% of customers and 69.9% of revenue. Scored on 1 Sep, segments ranked who came back by 9 Dec (87.3% of Champions, 13.4% of Lost; AUC 0.801). Lapse vs each customer's own rhythm ranked worse alone than days since last order (0.643 vs 0.709)"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/customer-retention-cohort-rfm",
   },
   {
     date: "2026-12-08", tag: "Retention · Day 2", title: "EDA: a flat 90-day churn rule would call next Christmas's customers lost",
     items: ["Kaplan-Meier on 4,861 new customers (censored at the data end): 42.0% reorder by day 90, 70.5% by day 365, median wait 126 days. Gaps measured in order-days, since 9.9% of orders were a second invoice the same day",
             "Revenue is concentrated (Gini 0.736): 12.8% of customers with 11+ order-days bring 62.3% of revenue; 28.5% bought once and bring 3.8%",
             "Sep–Nov joiners keep pace for 90 days then stall (61.2% vs 73.2% by day 365, log-rank p = 0.00044); 29.7% of customers silent 90+ days on 1 Sep 2011 ordered again by 9 Dec, and holding frequency fixed, Christmas-leaning buyers came back more"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/customer-retention-cohort-rfm",
   },
   {
     date: "2026-12-07", tag: "Power BI · Subscriptions", title: "Customer Churn & Retention Dashboard shipped",
@@ -47,7 +47,7 @@ window.BUILD_LOG = [
     items: ["New week: UCI Online Retail II, 1,067,371 invoice lines from a UK gift-ware wholesaler (Dec 2009 – Dec 2011); five questions from a Head of CRM on retention, segments, churn signals, seasonality and value",
             "Every line on 1–9 Dec 2010 appears twice because both workbook sheets contain those days (22,844 lines, £378,710); 275 invoices were cancelled in full, one an 80,995-unit order. 28 logged rules, 40,301 rows quarantined, 17 of 17 checks pass",
             "A £ bridge from £19.29m raw to £16.40m of identified customers' net product revenue ties exactly: 5,839 customers, 36,319 orders. 22.77% of lines have no customer ID, rising each November"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/customer-retention-cohort-rfm",
   },
   {
     date: "2026-12-06", tag: "Olist · Day 7", title: "Project complete: a fresh-clone check that caught a real problem",
