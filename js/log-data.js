@@ -2,11 +2,18 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
-  link: "https://rahman17309.github.io/work/retention-dashboard.html",
-  day: 5, of: 7,
-  next: "Saturday: £ sizing of a targeted win-back programme against contacting everyone, recommendations report and case study",
+  link: "https://rahman17309.github.io/work/customer-retention-cohort-rfm.html",
+  day: 6, of: 7,
+  next: "Sunday: final README, interview Q&A, fresh-clone check and the project card",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-12", tag: "Retention · Day 6", title: "What a win-back call list is worth, when nobody knows how many churners a call keeps",
+    items: ["Measured what a save is worth on the same Dec–Mar window a year earlier: £0.59 to £2.24 of next-year revenue per £1 of last year's spend. Revenue at stake is £1.70m (95% CI £1.54m–£1.86m), not the £1.96m the shortcut gave",
+            "The 850 customers with the most value at stake pay for £12 calls if 4.1% of would-be churners stay; calling all 4,250 needs 7.5%. A 425 / 425 holdout would catch a 10% save rate only 34% of the time, so the first recommendation is a properly sized test",
+            "Surprise: Christmas buyers did not come back on their own more than other churners (32.3% vs 29.3%, p = 0.100), so they stay on the list. Recommendations report and case study published"],
+    link: "https://rahman17309.github.io/work/customer-retention-cohort-rfm.html",
+  },
   {
     date: "2026-12-11", tag: "Retention · Day 5", title: "A lab-notebook dashboard: follow one cohort through every chart",
     items: ["One self-contained page (Observable Plot, IBM Plex Mono + Source Serif 4, no external requests): retention curves, 23 small multiples, a cohort heatmap and revenue per customer. Hover a cohort anywhere and it lights up in all four; Nov 2010 is weak in months 2 to 10 and then has the best month 12 (25.1%)",
