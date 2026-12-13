@@ -21,6 +21,7 @@ CASES = [
       ("Churn model, out of time", "Point-in-time features at 15 monthly snapshots, a purge gap so no training label overlaps the test window, logistic regression vs gradient-boosted trees chosen on validation, and a paired bootstrap against the RFM score on a test snapshot scored once."),
       ("Lab-notebook dashboard", "One self-contained page built with Observable Plot: hover a cohort and it lights up in every chart; click a segment to list its customers with churn risk. 10 tie-out checks must pass before the page is written."),
       ("Impact and recommendations", "The value of a save measured on the same Dec–Mar window a year earlier, four call policies compared on break-even save rate, call depth, a power calculation for a holdout test, a Christmas-buyer test and a second-order programme, with 1,000 seeded bootstrap draws."),
+      ("Fresh-clone check", "A clean clone in a new environment rebuilds everything in 68 seconds, and a verify script compares every table and notebook output with the committed version. It caught float noise from parallel sums in three dashboard marts and a missing dependency; after the fixes, 32 of 32 results reproduce."),
     ],
     findings=[
       "Retention is a calendar effect as much as a decay: 20.9% of new customers order again in month 1, it slides to 13.4% by month 10, and Christmas pulls month 12 back to 18.4%.",
