@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Customer Retention: cohorts, RFM segmentation and churn signals",
   link: "https://rahman17309.github.io/work/customer-retention-cohort-rfm.html",
-  day: 6, of: 7,
-  next: "Sunday: final README, interview Q&A, fresh-clone check and the project card",
+  day: 7, of: 7,
+  next: "Complete. Next week (14–20 Dec): an advanced SQL case study on a warehouse-style schema, 20+ business questions",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-13", tag: "Retention · Day 7", title: "Project complete: rebuilt from a fresh clone, 32 of 32 results reproduce",
+    items: ["Fresh clone in a new environment (Python 3.13, pandas 3.0, DuckDB 2.0): hash-checked download, cleaning, six notebooks, dashboard and impact sizing in 68 seconds. A new verify script compares every table and notebook output with the committed version",
+            "First pass: 29 of 32. DuckDB's parallel float sums moved cohort revenue in the 11th decimal (8.7e-11) and Playwright was missing from requirements.txt. One-thread marts, stable printed precision and a lock file fixed it: 32 of 32, all 22 CSVs byte-identical",
+            "Final README answers the five CRM questions with numbers; LEARNING.md closes with project-level interview Q&A; project card added to the Work grid"],
+    link: "https://github.com/Rahman17309/customer-retention-cohort-rfm",
+  },
   {
     date: "2026-12-12", tag: "Retention · Day 6", title: "What a win-back call list is worth, when nobody knows how many churners a call keeps",
     items: ["Measured what a save is worth on the same Dec–Mar window a year earlier: £0.59 to £2.24 of next-year revenue per £1 of last year's spend. Revenue at stake is £1.70m (95% CI £1.54m–£1.86m), not the £1.96m the shortcut gave",
