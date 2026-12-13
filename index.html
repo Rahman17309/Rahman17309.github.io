@@ -165,6 +165,19 @@
         </div>
 
         <div class="cards" id="cards">
+          <article class="pcard glass reveal" data-cat="analytics" data-more="Retention analysis on two years of real invoices from a UK online gift-ware wholesaler (UCI Online Retail II, hash-verified download). A logged cleaning pipeline (28 rules, 17 checks) found a week exported twice and bridged £19.29m raw to £16.40m of identified customers' revenue. Kaplan-Meier time to second order, nine DuckDB SQL queries (zero-filled cohort grid, tie-safe RFM at any snapshot, segment migration, point-in-time churn features), and a churn model on purged out-of-time folds that barely beat RFM (AUC +0.006) but, ranked by risk × spend, reached 48.9% of churners' spend instead of 10.8%. Measured what a save is worth on the same window a year earlier: £1.70m at stake, and the top 850 customers break even at a 4.1% save rate. A lab-notebook dashboard in Observable Plot with linked cohort highlighting and 10 tie-outs. A fresh clone reproduces all 32 results.">
+            <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/retention.jpg" alt="" loading="lazy" width="1200" height="750">
+              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+            <div class="pcard__body">
+              <p class="pcard__kicker">Retail · Retention · SQL + modelling</p>
+              <h3><a href="work/customer-retention-cohort-rfm.html">Customer Retention: Cohorts, RFM &amp; Churn Signals</a></h3>
+              <p>Measured cohort retention and RFM segments on 5,839 real customers, ranked churn risk by money at stake, and sized a win-back call list.</p>
+              <ul class="kpis"><li><b>£1.70m</b> revenue at stake</li><li><b>4.1%</b> break-even save rate</li></ul>
+              <ul class="tags"><li>SQL</li><li>DuckDB</li><li>scikit-learn</li><li>Observable Plot</li></ul>
+              <div class="pcard__links"><a class="pcard__case" href="work/customer-retention-cohort-rfm.html">Read case study →</a><a href="https://github.com/Rahman17309/customer-retention-cohort-rfm" target="_blank" rel="noopener">Code ↗</a></div>
+            </div>
+          </article>
+
           <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian fibre-broadband provider across FY25–FY26. Star schema with 2 fact and 3 dimension tables over 500k customer-months and 113k support tickets, a fiscal-year date table and 59 DAX measures (monthly churn, semi-additive subscribers and MRR, ARPU and CLV, cohort retention that blanks months a cohort has not reached, a 0–100 churn risk score with TREATAS, and an inactive churn-date relationship as an independent check). Found that month-to-month plans churn 6.6× more than annual plans, South churn doubled after a rival launched, and the first 3 months churn 4× more; sized the fixes at about ₹2 Cr a year. Custom vivid theme, page navigator and click-to-filter design. Key numbers checked in DAX query view against pandas.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/customer-churn.jpg" alt="" loading="lazy" width="1200" height="750">
               <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
@@ -179,7 +192,7 @@
           </article>
           <article class="pcard glass reveal" data-cat="analytics" data-more="End-to-end analysis of about 100k real orders from Olist, a Brazilian marketplace (public dataset, hash-verified download). A logged cleaning pipeline (32 rules, 23 validation checks), seven DuckDB SQL deep-dives (delivery legs, routes, a seller scorecard with Wilson and Bayesian guards, cohorts), and a causal check of what a late delivery costs: −1.94 stars with controls and seller fixed effects, confirmed by matching and a negative control. Found that 74.5% of late orders are reviewed before the parcel arrives. A hand-built d3 report filters by clicking the map, timeline or route matrix, with 9 tie-out checks. Sized three levers at rates Olist already achieves elsewhere, with bootstrap intervals: 3,392 late orders and 1,609 1-star reviews a year. A fresh clone reproduces all 26 results.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/olist.jpg" alt="" loading="lazy" width="1200" height="750">
-              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+              <span class="pcard__qv" aria-hidden="true">Quick view</span></button>
             <div class="pcard__body">
               <p class="pcard__kicker">E-commerce · SQL + statistics</p>
               <h3><a href="work/olist-ecommerce-analytics.html">Olist E-commerce Analytics</a></h3>
