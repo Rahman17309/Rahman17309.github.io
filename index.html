@@ -94,7 +94,7 @@
       <div class="stat glass reveal"><b><span class="count" data-to="3">3</span>+</b><span>years in data &amp; business analysis</span></div>
       <div class="stat glass reveal"><b>Amazon</b><span>Business Analyst, Seller Flex &amp; Transparency</span></div>
       <div class="stat glass reveal"><b><span class="count" data-to="60">60</span>%</b><span>less manual reporting via automation</span></div>
-      <div class="stat glass reveal"><b><span class="count" data-to="9">9</span></b><span>public analytics projects on GitHub</span></div>
+      <div class="stat glass reveal"><b><span class="count" data-to="10">10</span></b><span>public analytics projects on GitHub</span></div>
     </section>
 
     <!-- ABOUT -->
@@ -165,6 +165,18 @@
         </div>
 
         <div class="cards" id="cards">
+          <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian IT services and support company with about 5,900 employees across FY25–FY26. Star schema with a monthly headcount snapshot (136k employee-months) and 5 dimensions, a fiscal-year date table and 70 DAX measures (annualised and regrettable attrition, semi-additive headcount, compa-ratio, cost of attrition by level, a 0–100 flight-risk score with TREATAS, and inactive hire- and exit-date relationships as independent checks). Found that GCC hiring pushed tech attrition in Bengaluru and Hyderabad from 12.6% to 29.7%, below-band pay doubles attrition and 20+ overtime hours drive Customer Support exits; priced attrition at ₹67 Cr and sized the fixes at about ₹5 Cr a year net. Key numbers checked in DAX query view against pandas, to the rupee.">
+            <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/hr-attrition.jpg" alt="" loading="lazy" width="1200" height="750">
+              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+            <div class="pcard__body">
+              <p class="pcard__kicker">HR · Power BI</p>
+              <h3><a href="work/hr-attrition-workforce.html">HR Attrition &amp; Workforce Dashboard</a></h3>
+              <p>Attrition jumped from 16.2% to 21.1% and cost ₹67 Cr. Found who leaves and why, priced the cost of attrition, and scored the employees to talk to next.</p>
+              <ul class="kpis"><li><b>387</b> flight risks scored</li><li><b>~₹5 Cr/yr</b> net saving sized</li></ul>
+              <ul class="tags"><li>Power BI</li><li>DAX</li><li>HR analytics</li><li>Star schema</li></ul>
+              <div class="pcard__links"><a class="pcard__case" href="work/hr-attrition-workforce.html">Read case study →</a><a href="https://github.com/Rahman17309/HR-Attrition-Workforce-PowerBI" target="_blank" rel="noopener">Code ↗</a></div>
+            </div>
+          </article>
           <article class="pcard glass reveal" data-cat="analytics" data-more="Retention analysis on two years of real invoices from a UK online gift-ware wholesaler (UCI Online Retail II, hash-verified download). A logged cleaning pipeline (28 rules, 17 checks) found a week exported twice and bridged £19.29m raw to £16.40m of identified customers' revenue. Kaplan-Meier time to second order, nine DuckDB SQL queries (zero-filled cohort grid, tie-safe RFM at any snapshot, segment migration, point-in-time churn features), and a churn model on purged out-of-time folds that barely beat RFM (AUC +0.006) but, ranked by risk × spend, reached 48.9% of churners' spend instead of 10.8%. Measured what a save is worth on the same window a year earlier: £1.70m at stake, and the top 850 customers break even at a 4.1% save rate. A lab-notebook dashboard in Observable Plot with linked cohort highlighting and 10 tie-outs. A fresh clone reproduces all 32 results.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/retention.jpg" alt="" loading="lazy" width="1200" height="750">
               <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
@@ -180,7 +192,7 @@
 
           <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian fibre-broadband provider across FY25–FY26. Star schema with 2 fact and 3 dimension tables over 500k customer-months and 113k support tickets, a fiscal-year date table and 59 DAX measures (monthly churn, semi-additive subscribers and MRR, ARPU and CLV, cohort retention that blanks months a cohort has not reached, a 0–100 churn risk score with TREATAS, and an inactive churn-date relationship as an independent check). Found that month-to-month plans churn 6.6× more than annual plans, South churn doubled after a rival launched, and the first 3 months churn 4× more; sized the fixes at about ₹2 Cr a year. Custom vivid theme, page navigator and click-to-filter design. Key numbers checked in DAX query view against pandas.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/customer-churn.jpg" alt="" loading="lazy" width="1200" height="750">
-              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+              <span class="pcard__qv" aria-hidden="true">Quick view</span></button>
             <div class="pcard__body">
               <p class="pcard__kicker">Subscriptions · Power BI</p>
               <h3><a href="work/customer-churn-retention.html">Customer Churn &amp; Retention Dashboard</a></h3>
@@ -644,8 +656,8 @@ ORDER BY priority;</code></pre></div>
   <script src="js/loader.js?v=9"></script>
   <script src="js/main.js?v=9"></script>
   <script src="js/interact.js?v=9"></script>
-  <script src="js/chat.js?v=14"></script>
-  <script src="js/log-data.js?v=39"></script>
+  <script src="js/chat.js?v=15"></script>
+  <script src="js/log-data.js?v=40"></script>
   <script src="js/extras.js?v=9"></script>
   <script data-goatcounter="https://rahman17309.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

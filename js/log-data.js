@@ -8,6 +8,13 @@ window.BUILD_NOW = {
 };
 window.BUILD_LOG = [
   {
+    date: "2026-12-13", tag: "Power BI · HR", title: "HR Attrition & Workforce Dashboard shipped",
+    items: ["Star schema (monthly headcount snapshot + 5 dims) over 136,330 employee-months for 7,986 employees; fiscal-year date table and 70 DAX measures",
+            "Found why attrition rose from 16.2% to 21.1%: GCC hiring lifted Bengaluru/Hyderabad tech attrition from 12.6% to 29.7%, below-band staff leave at 33.4% (1.9×), 20+ overtime hours drive Customer Support exits (45.1% vs 17.2%)",
+            "Cost of attrition ₹67.3 Cr; a DAX flight-risk score flags 387 employees (2.4× exits in a back-test, ₹28.2 Cr replacement exposure); fixes sized at ≈₹5 Cr a year net"],
+    link: "https://github.com/Rahman17309/HR-Attrition-Workforce-PowerBI",
+  },
+  {
     date: "2026-12-13", tag: "Retention · Day 7", title: "Project complete: rebuilt from a fresh clone, 32 of 32 results reproduce",
     items: ["Fresh clone in a new environment (Python 3.13, pandas 3.0, DuckDB 2.0): hash-checked download, cleaning, six notebooks, dashboard and impact sizing in 68 seconds. A new verify script compares every table and notebook output with the committed version",
             "First pass: 29 of 32. DuckDB's parallel float sums moved cohort revenue in the 11th decimal (8.7e-11) and Playwright was missing from requirements.txt. One-thread marts, stable printed precision and a lock file fixed it: 32 of 32, all 22 CSVs byte-identical",
