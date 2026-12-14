@@ -1,12 +1,19 @@
 // Build log: newest first. Add one entry per working day.
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
-  project: "Customer Retention: cohorts, RFM segmentation and churn signals",
-  link: "https://rahman17309.github.io/work/customer-retention-cohort-rfm.html",
-  day: 7, of: 7,
-  next: "Complete. Next week (14–20 Dec): an advanced SQL case study on a warehouse-style schema, 20+ business questions",
+  project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
+  link: "https://github.com/Rahman17309",
+  day: 1, of: 7,
+  next: "Tuesday: the warehouse itself (star schema, SCD2 customer dimension for city moves and tier upgrades, effective-dated prices and GST) and a first EDA on it",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-14", tag: "SQL Case Study · Day 1", title: "Six source systems, three versions of the truth: building the staging layer",
+    items: ["New project: HomeCo, a fictional omnichannel home-goods retailer (23 stores, web, app, marketplace). A seeded generator writes 12 messy extracts for FY25–FY26 plus an answer key; leadership's 24 questions are written down before any SQL",
+            "39 cleaning rules in DuckDB SQL, each logged: the orders export held every version of an order (counting rows overstates sales 27.9%), five timestamp formats (read naively, 3,162 orders land in the wrong month), 917 duplicate customer records merged while 119 shared family phones stay apart, and a marketplace feed that sent prices without GST for a quarter (Rs 7.56 lakh restored)",
+            "214 zero or negative quantities recovered from the order's control total instead of deleted. Revenue bridge ties to Rs 0.00, 28 of 28 checks pass, and scored against the answer key every order, timestamp and rupee matches"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-13", tag: "Power BI · HR", title: "HR Attrition & Workforce Dashboard shipped",
     items: ["Star schema (monthly headcount snapshot + 5 dims) over 136,330 employee-months for 7,986 employees; fiscal-year date table and 70 DAX measures",
