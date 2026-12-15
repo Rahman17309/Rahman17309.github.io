@@ -11,7 +11,7 @@ window.BUILD_LOG = [
     date: "2026-12-15", tag: "SQL Case Study · Day 2", title: "A warehouse that remembers: rebuilding customer history the CRM never kept",
     items: ["Star schema in DuckDB SQL: five dimensions (incl. an SCD Type 2 customer joined with ASOF JOIN, and shelf prices split at the GST change) and five facts. 37 tests gate the build: keys, row conservation, tie-outs to the paisa, no gaps or overlaps in customer history",
             "The CRM logs only new values. The spend rule reproduced all 4,219 logged tier upgrades to within a minute, so it also dates 20 the log missed; pre-move cities inferred from store visits were right for 601 of 601 movers. A Type 1 dimension would have credited Gold members with 3.2x the sales they made while Gold",
-            "First EDA: realised sales ex-GST Rs 15.28 cr to Rs 23.01 cr (+50.6%) after RTO and refunds; aligned by days to Diwali, both seasons peak at about 2.9x baseline 2 to 4 days before; the top 10% of customers make 39.2% of customer sales"],
+            "First EDA: realised sales ex-GST Rs 15.28 cr to Rs 23.01 cr (+50.6%) after RTO and refunds; aligned by days to Diwali, both seasons peak at 2.89x and 2.83x baseline, 2 to 4 days before; the top 10% of customers make 39.2% of customer sales"],
     link: "https://github.com/Rahman17309",
   },
   {
