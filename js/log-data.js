@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
   link: "https://github.com/Rahman17309",
-  day: 1, of: 7,
-  next: "Tuesday: the warehouse itself (star schema, SCD2 customer dimension for city moves and tier upgrades, effective-dated prices and GST) and a first EDA on it",
+  day: 2, of: 7,
+  next: "Wednesday: the SQL deep-dive, all 24 leadership questions answered from the warehouse (CTEs, window functions, as-of joins), each reconciled to the finance totals",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-15", tag: "SQL Case Study · Day 2", title: "A warehouse that remembers: rebuilding customer history the CRM never kept",
+    items: ["Star schema in DuckDB SQL: five dimensions (incl. an SCD Type 2 customer joined with ASOF JOIN, and shelf prices split at the GST change) and five facts. 37 tests gate the build: keys, row conservation, tie-outs to the paisa, no gaps or overlaps in customer history",
+            "The CRM logs only new values. The spend rule reproduced all 4,219 logged tier upgrades to within a minute, so it also dates 20 the log missed; pre-move cities inferred from store visits were right for 601 of 601 movers. A Type 1 dimension would have credited Gold members with 3.2x the sales they made while Gold",
+            "First EDA: realised sales ex-GST Rs 15.28 cr to Rs 23.01 cr (+50.6%) after RTO and refunds; aligned by days to Diwali, both seasons peak at about 2.9x baseline 2 to 4 days before; the top 10% of customers make 39.2% of customer sales"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-14", tag: "SQL Case Study · Day 1", title: "Six source systems, three versions of the truth: building the staging layer",
     items: ["New project: HomeCo, a fictional omnichannel home-goods retailer (23 stores, web, app, marketplace). A seeded generator writes 12 messy extracts for FY25–FY26 plus an answer key; leadership's 24 questions are written down before any SQL",
