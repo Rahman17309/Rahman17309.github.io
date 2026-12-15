@@ -2,7 +2,7 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
-  link: "https://github.com/Rahman17309",
+  link: "https://github.com/Rahman17309/sql-business-case-study",
   day: 2, of: 7,
   next: "Wednesday: the SQL deep-dive, all 24 leadership questions answered from the warehouse (CTEs, window functions, as-of joins), each reconciled to the finance totals",
 };
@@ -12,14 +12,14 @@ window.BUILD_LOG = [
     items: ["Star schema in DuckDB SQL: five dimensions (incl. an SCD Type 2 customer joined with ASOF JOIN, and shelf prices split at the GST change) and five facts. 37 tests gate the build: keys, row conservation, tie-outs to the paisa, no gaps or overlaps in customer history",
             "The CRM logs only new values. The spend rule reproduced all 4,219 logged tier upgrades to within a minute, so it also dates 20 the log missed; pre-move cities inferred from store visits were right for 601 of 601 movers. A Type 1 dimension would have credited Gold members with 3.2x the sales they made while Gold",
             "First EDA: realised sales ex-GST Rs 15.28 cr to Rs 23.01 cr (+50.6%) after RTO and refunds; aligned by days to Diwali, both seasons peak at 2.89x and 2.83x baseline, 2 to 4 days before; the top 10% of customers make 39.2% of customer sales"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/sql-business-case-study",
   },
   {
     date: "2026-12-14", tag: "SQL Case Study · Day 1", title: "Six source systems, three versions of the truth: building the staging layer",
     items: ["New project: HomeCo, a fictional omnichannel home-goods retailer (23 stores, web, app, marketplace). A seeded generator writes 12 messy extracts for FY25–FY26 plus an answer key; leadership's 24 questions are written down before any SQL",
             "39 cleaning rules in DuckDB SQL, each logged: the orders export held every version of an order (counting rows overstates sales 27.9%), five timestamp formats (read naively, 3,162 orders land in the wrong month), 917 duplicate customer records merged while 119 shared family phones stay apart, and a marketplace feed that sent prices without GST for a quarter (Rs 7.56 lakh restored)",
             "214 zero or negative quantities recovered from the order's control total instead of deleted. Revenue bridge ties to Rs 0.00, 28 of 28 checks pass, and scored against the answer key every order, timestamp and rupee matches"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/sql-business-case-study",
   },
   {
     date: "2026-12-13", tag: "Power BI · HR", title: "HR Attrition & Workforce Dashboard shipped",
