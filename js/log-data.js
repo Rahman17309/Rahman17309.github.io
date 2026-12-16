@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
   link: "https://github.com/Rahman17309/sql-business-case-study",
-  day: 2, of: 7,
-  next: "Wednesday: the SQL deep-dive, all 24 leadership questions answered from the warehouse (CTEs, window functions, as-of joins), each reconciled to the finance totals",
+  day: 3, of: 7,
+  next: "Thursday: validation. Confidence intervals for the GST-cut and price-increase estimates, a comparison group for the Gold upgrade, query plans, and every answer reconciled back to the source extracts",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-16", tag: "SQL Case Study · Day 3", title: "24 business questions, 24 SQL files, 17 tie-outs (and four answers that changed once the trap was handled)",
+    items: ["Each leadership question is one DuckDB SQL file (CTEs, LAG/LEAD, NTILE, RANK, GROUPING SETS, as-of joins to the SCD2 customer and the price history). A runner saves every answer and stops on any of 17 tie-outs. The first run failed: Rs 12.6 lakh of April cash for March orders, which now ties to the 31 March receivable",
+            "Growth +50.6%: like-for-like stores +27.8%, online 55% of the increase. Private label passed on 95.4% of the September GST cut, national brands 55.0%. Units in the cut categories rose 20.0% vs control, but the same weeks of 2024 show 6.3% from Diwali alone, so the net effect is +12.9%",
+            "Traps caught: a repeat rate of 96.3% that is really 57.2% (avg() skipped customers who never returned); a −11.9% price-increase effect that is 0.0% when pooled; a Gold upgrade that looks like −58% because the spend that earned it sits in the before window. Courier C is on time 44.5% of the time vs 70.6% for A"],
+    link: "https://github.com/Rahman17309/sql-business-case-study",
+  },
   {
     date: "2026-12-15", tag: "SQL Case Study · Day 2", title: "A warehouse that remembers: rebuilding customer history the CRM never kept",
     items: ["Star schema in DuckDB SQL: five dimensions (incl. an SCD Type 2 customer joined with ASOF JOIN, and shelf prices split at the GST change) and five facts. 37 tests gate the build: keys, row conservation, tie-outs to the paisa, no gaps or overlaps in customer history",
