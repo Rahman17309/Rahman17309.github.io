@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
   link: "https://github.com/Rahman17309/sql-business-case-study",
-  day: 3, of: 7,
-  next: "Thursday: validation. Confidence intervals for the GST-cut and price-increase estimates, a comparison group for the Gold upgrade, query plans, and every answer reconciled back to the source extracts",
+  day: 4, of: 7,
+  next: "Friday: a query-console dashboard (dark IDE-style, JetBrains Mono + Manrope, Vega-Lite). Pick one of the 24 questions and switch between its chart, its table and the SQL that produced it",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-17", tag: "SQL Case Study · Day 4", title: "Validation day: 110 of 110 checks, three causal answers with intervals, and one \"significant\" result that was wrong",
+    items: ["A second implementation in pandas (no SQL, nothing shared with the pipeline) rebuilds 12 headline numbers from the raw CSVs: orders, cancellations, order value, cash, refunds, the 31 March receivable. All 12 match. Its first run was 3 orders out, and the bug was in the new code: a QA email stored as \"  Qa4@Homeco-Test.In \"",
+            "Bootstraps that resample what varies together (weeks, SKUs, customers): the GST cut lifted units +12.9% (95% CI +4.2% to +22.5%; the generator's true effect is +12%). Price increases: 0.0% (CI −3.7% to +6.1%), but the data could only detect a 7.1% change, so \"no effect found\" is as far as it goes",
+            "Gold upgrade vs 12 placebo spend thresholds earned the same way: +0.4% (CI −3.1% to +4.0%), no effect. A straight-line version gave −3.6% with an interval excluding zero; the placebos showed the same gap where nothing happens. Query plans: no nested-loop joins, and Q23's receivable rewritten as a running sum (38.0M intermediate rows on a daily spine down to 240,827)"],
+    link: "https://github.com/Rahman17309/sql-business-case-study",
+  },
   {
     date: "2026-12-16", tag: "SQL Case Study · Day 3", title: "24 business questions, 24 SQL files, 17 tie-outs (and four answers that changed once the trap was handled)",
     items: ["Each leadership question is one DuckDB SQL file (CTEs, LAG/LEAD, NTILE, RANK, GROUPING SETS, as-of joins to the SCD2 customer and the price history). A runner saves every answer and stops on any of 17 tie-outs. The first run failed: Rs 12.6 lakh of April cash for March orders, which now ties to the 31 March receivable",
