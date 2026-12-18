@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
   link: "https://github.com/Rahman17309/sql-business-case-study",
-  day: 4, of: 7,
-  next: "Friday: a query-console dashboard (dark IDE-style, JetBrains Mono + Manrope, Vega-Lite). Pick one of the 24 questions and switch between its chart, its table and the SQL that produced it",
+  day: 5, of: 7,
+  next: "Saturday: size the 24 answers in rupees, write the recommendations report and publish the case-study page",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-18", tag: "SQL Case Study · Day 5", title: "A query console for the 24 answers: pick a question, then see the chart, the table or the SQL",
+    items: ["One self-contained page in a dark editor style (JetBrains Mono + Manrope, Vega-Lite): questions on the left, the finding as the headline, and a toggle between chart, answer table and the SQL file. Keyboard shortcuts, a filter that also searches the SQL, sortable tables and deep links like #q16/chart",
+            "The build is a test: all 24 SQL files are executed again and each output must be byte-identical to its published answer CSV, and every tie-out must pass, before the page is written (29/29 checks). Headlines are generated from the answer tables, which caught a would-be \"understated by 100%\" that was really the Unknown-city bucket",
+            "A headless-Chromium check opens all 24 questions in all 3 views at desktop and 390 px and fails on any JS error, missing chart or short table (9/9 pass). It caught two bugs: deep links ignored when only the hash changed, and a header 14 px too wide on a phone"],
+    link: "https://rahman17309.github.io/work/sql-console-dashboard.html",
+  },
   {
     date: "2026-12-17", tag: "SQL Case Study · Day 4", title: "Validation day: 110 of 110 checks, three causal answers with intervals, and one \"significant\" result that was wrong",
     items: ["A second implementation in pandas (no SQL, nothing shared with the pipeline) rebuilds 12 headline numbers from the raw CSVs: orders, cancellations, order value, cash, refunds, the 31 March receivable. All 12 match. Its first run was 3 orders out, and the bug was in the new code: a QA email stored as \"  Qa4@Homeco-Test.In \"",
