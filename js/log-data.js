@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
   link: "https://github.com/Rahman17309/sql-business-case-study",
-  day: 5, of: 7,
-  next: "Saturday: size the 24 answers in rupees, write the recommendations report and publish the case-study page",
+  day: 6, of: 7,
+  next: "Sunday: final README, interview Q&A, a fresh-clone rebuild check and the project card",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-19", tag: "SQL Case Study · Day 6", title: "What the 24 answers are worth: pricing made the money, the operational fixes are small",
+    items: ["Eight impact queries and a sizing script: seven levers as low / base / high ranges, with measured intervals kept apart from named assumptions (courier fee per returned parcel, prepaid conversion, cost of capital), and 14 tie-outs to the published answers before anything is sized",
+            "The 400 list-price increases (average +8.6%) added Rs 95.6 lakh of margin and would only have lost money at an elasticity of −2.39, far outside the measured −0.42 to +0.70. National brands kept Rs 12.8 lakh of the GST cut, and the private label that passed on 95% gained no measurably larger volume",
+            "Closing the Jaipur store gave up Rs 5.4–9.1 lakh of margin a year (Jaipur grew least of 19 cities given the same comparison; walk-in guests can't be followed). Gold is worth at most Rs 98 per new member. Late deliveries change neither returns nor reorders, so Courier C is a rate question. Case study and recommendations report published"],
+    link: "https://rahman17309.github.io/work/sql-business-case-study.html",
+  },
   {
     date: "2026-12-18", tag: "SQL Case Study · Day 5", title: "A query console for the 24 answers: pick a question, then see the chart, the table or the SQL",
     items: ["One self-contained page in a dark editor style (JetBrains Mono + Manrope, Vega-Lite): questions on the left, the finding as the headline, and a toggle between chart, answer table and the SQL file. Keyboard shortcuts, a filter that also searches the SQL, sortable tables and deep links like #q16/chart",
