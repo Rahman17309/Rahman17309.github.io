@@ -8,6 +8,13 @@ window.BUILD_NOW = {
 };
 window.BUILD_LOG = [
   {
+    date: "2026-12-20", tag: "Power BI · Supply chain", title: "Supply Chain & Inventory Dashboard shipped",
+    items: ["Star schema with three facts at different grains (9,408 PO lines, 17,280 monthly model × warehouse snapshots, 12,689 shipments), 4 shared dimensions, a fiscal-year date table and 72 DAX measures",
+            "Found why supplier OTIF fell from 90.7% to 69.7%: Coolbreeze (35.8%), Arctic Line (43.7%) and Sudha (53.3%) caused 88.5% of failed PO lines, arriving 15–17 days late on fast-moving A-class models",
+            "Priced the damage: ₹25.65 Cr lost sales, ₹1.89 Cr express cross-shipping (freight 2.11% → 2.41% of sales), C-class days of supply 84 → 125 with ₹3.95 Cr excess stock; fixes sized at ₹5–6 Cr a year"],
+    link: "https://github.com/Rahman17309/Supply-Chain-Inventory-PowerBI",
+  },
+  {
     date: "2026-12-20", tag: "SQL Case Study · Day 7", title: "Project complete: rebuilt from a fresh clone, 80 of 80 results reproduce",
     items: ["Fresh clone in a new environment (Python 3.13, pandas 3.1, DuckDB 2.0): seeded generator, cleaning, warehouse, 24 SQL answers, statistics, impact, dashboard and browser check in 81 seconds, with every check in the 110-check chain passing again",
             "A new verify script compares all 74 committed data files and 6 notebooks with the versions at HEAD, query timings left out. First pass 79 of 80: the checker masked run times but not their padding. 70 data files came back byte-identical; two JSON files moved in the 12th digit from newer NumPy/SciPy (a same-environment rerun is byte-identical)",
