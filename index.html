@@ -165,6 +165,18 @@
         </div>
 
         <div class="cards" id="cards">
+          <article class="pcard glass reveal" data-cat="analytics" data-more="A warehouse and 24 leadership questions for a fictional Indian omnichannel home-goods retailer (23 stores, website, app, marketplace) across FY25–FY26. A seeded generator writes 12 messy extracts with an answer key; 39 logged DuckDB cleaning rules (CDC versions alone would overstate sales 27.9%) feed a star schema with an SCD Type 2 customer dimension rebuilt from a change log and 37 tests. Each question is one SQL file (CTEs, LAG/LEAD, NTILE, GROUPING SETS, as-of and range joins, a difference-in-differences with a placebo year) with 17 tie-outs to finance totals; 110 checks run from raw file to answer, including an independent pandas path. Intervals and placebo groups for the causal questions: the GST cut lifted units 12.9%, Gold has no measurable effect, and price increases added Rs 95.6 lakh of margin. A query-console dashboard in Vega-Lite shows each answer as a chart, a table or its SQL. A fresh clone reproduces all 80 results.">
+            <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/sqlcase.jpg" alt="" loading="lazy" width="1200" height="750">
+              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+            <div class="pcard__body">
+              <p class="pcard__kicker">Retail · Data warehouse · SQL + statistics</p>
+              <h3><a href="work/sql-business-case-study.html">HomeCo: Advanced SQL Case Study</a></h3>
+              <p>Built a retailer's first warehouse from 12 messy extracts and answered 24 leadership questions in SQL, every answer tied to finance totals.</p>
+              <ul class="kpis"><li><b>110/110</b> checks raw file to answer</li><li><b>Rs 95.6 lakh</b> margin from price increases</li></ul>
+              <ul class="tags"><li>SQL</li><li>DuckDB</li><li>Data warehouse</li><li>Vega-Lite</li></ul>
+              <div class="pcard__links"><a class="pcard__case" href="work/sql-business-case-study.html">Read case study →</a><a href="https://github.com/Rahman17309/sql-business-case-study" target="_blank" rel="noopener">Code ↗</a></div>
+            </div>
+          </article>
           <article class="pcard glass reveal" data-cat="analytics" data-more="Three-page Power BI report for a fictional Indian IT services and support company with about 5,900 employees across FY25–FY26. Star schema with a monthly headcount snapshot (136k employee-months) and 5 dimensions, a fiscal-year date table and 70 DAX measures (annualised and regrettable attrition, semi-additive headcount, compa-ratio, cost of attrition by level, a 0–100 flight-risk score with TREATAS, and inactive hire- and exit-date relationships as independent checks). Found that GCC hiring pushed tech attrition in Bengaluru and Hyderabad from 12.6% to 29.7%, below-band pay doubles attrition and 20+ overtime hours drive Customer Support exits; priced attrition at ₹67 Cr and sized the fixes at about ₹5 Cr a year net. Key numbers checked in DAX query view against pandas, to the rupee.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/hr-attrition.jpg" alt="" loading="lazy" width="1200" height="750">
               <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
@@ -179,7 +191,7 @@
           </article>
           <article class="pcard glass reveal" data-cat="analytics" data-more="Retention analysis on two years of real invoices from a UK online gift-ware wholesaler (UCI Online Retail II, hash-verified download). A logged cleaning pipeline (28 rules, 17 checks) found a week exported twice and bridged £19.29m raw to £16.40m of identified customers' revenue. Kaplan-Meier time to second order, nine DuckDB SQL queries (zero-filled cohort grid, tie-safe RFM at any snapshot, segment migration, point-in-time churn features), and a churn model on purged out-of-time folds that barely beat RFM (AUC +0.006) but, ranked by risk × spend, reached 48.9% of churners' spend instead of 10.8%. Measured what a save is worth on the same window a year earlier: £1.70m at stake, and the top 850 customers break even at a 4.1% save rate. A lab-notebook dashboard in Observable Plot with linked cohort highlighting and 10 tie-outs. A fresh clone reproduces all 32 results.">
             <button class="pcard__media" type="button" aria-label="Quick view of this project"><img src="assets/projects/retention.jpg" alt="" loading="lazy" width="1200" height="750">
-              <span class="badge">New</span><span class="pcard__qv" aria-hidden="true">Quick view</span></button>
+              <span class="pcard__qv" aria-hidden="true">Quick view</span></button>
             <div class="pcard__body">
               <p class="pcard__kicker">Retail · Retention · SQL + modelling</p>
               <h3><a href="work/customer-retention-cohort-rfm.html">Customer Retention: Cohorts, RFM &amp; Churn Signals</a></h3>
@@ -657,7 +669,7 @@ ORDER BY priority;</code></pre></div>
   <script src="js/main.js?v=9"></script>
   <script src="js/interact.js?v=9"></script>
   <script src="js/chat.js?v=15"></script>
-  <script src="js/log-data.js?v=47"></script>
+  <script src="js/log-data.js?v=48"></script>
   <script src="js/extras.js?v=9"></script>
   <script data-goatcounter="https://rahman17309.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
