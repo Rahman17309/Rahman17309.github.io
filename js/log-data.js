@@ -2,11 +2,18 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
-  link: "https://github.com/Rahman17309/sql-business-case-study",
-  day: 6, of: 7,
-  next: "Sunday: final README, interview Q&A, a fresh-clone rebuild check and the project card",
+  link: "https://rahman17309.github.io/work/sql-business-case-study.html",
+  day: 7, of: 7,
+  next: "Complete. Next week (21–27 Dec): revenue and demand forecasting, baseline vs ETS vs Prophet with backtesting",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-20", tag: "SQL Case Study · Day 7", title: "Project complete: rebuilt from a fresh clone, 80 of 80 results reproduce",
+    items: ["Fresh clone in a new environment (Python 3.13, pandas 3.1, DuckDB 2.0): seeded generator, cleaning, warehouse, 24 SQL answers, statistics, impact, dashboard and browser check in 81 seconds, with every check in the 110-check chain passing again",
+            "A new verify script compares all 74 committed data files and 6 notebooks with the versions at HEAD, query timings left out. First pass 79 of 80: the checker masked run times but not their padding. 70 data files came back byte-identical; two JSON files moved in the 12th digit from newer NumPy/SciPy (a same-environment rerun is byte-identical)",
+            "Final README answers the leadership's questions with numbers; LEARNING.md closes with project-level interview Q&A; project card added to the Work grid"],
+    link: "https://github.com/Rahman17309/sql-business-case-study",
+  },
   {
     date: "2026-12-19", tag: "SQL Case Study · Day 6", title: "What the 24 answers are worth: pricing made the money, the operational fixes are small",
     items: ["Eight impact queries and a sizing script: seven levers as low / base / high ranges, with measured intervals kept apart from named assumptions (courier fee per returned parcel, prepaid conversion, cost of capital), and 14 tie-outs to the published answers before anything is sized",
