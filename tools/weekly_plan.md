@@ -10,7 +10,7 @@ The daily 10:40 IST run reads this file to know what to build. Update the **Stat
 | 2 | 30 Nov–6 Dec 2026 | E-commerce Analytics on the Olist public dataset (sales, delivery, reviews, sellers) | olist-ecommerce-analytics | Sales performance | ✅ Done |
 | 3 | 7–13 Dec 2026 | Customer Retention: cohorts, RFM segmentation and churn signals | customer-retention-cohort-rfm | Cohort analysis | ✅ Done |
 | 4 | 14–20 Dec 2026 | Advanced SQL Case Study (warehouse-style schema, 20+ business questions) | sql-business-case-study | Data warehouse / ETL basics | ✅ Done |
-| 5 | 21–27 Dec 2026 | Revenue & Demand Forecasting (baseline vs ETS vs Prophet, backtesting) | revenue-demand-forecasting | Revenue forecasting | Planned |
+| 5 | 21–27 Dec 2026 | Revenue & Demand Forecasting (baseline vs ETS vs Prophet, backtesting) | revenue-demand-forecasting | Revenue forecasting | In progress |
 | 6 | 28 Dec 2026–3 Jan 2027 | Transaction Fraud Monitoring (rules + anomaly detection + network of linked accounts) | fraud-monitoring-analytics | Fraud detection, fraudulent account network | Planned |
 | 7 | 4–10 Jan 2027 | Marketing ROI & Attribution (channel ROAS, multi-touch attribution, CAC) | marketing-roi-attribution | Marketing attribution, customer acquisition | Planned |
 | 8 | 11–17 Jan 2027 | A/B Testing Framework (reusable Python toolkit + 3 worked experiments) | ab-testing-framework | A/B testing framework | Planned |
