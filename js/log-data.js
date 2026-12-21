@@ -1,12 +1,19 @@
 // Build log: newest first. Add one entry per working day.
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
-  project: "Advanced SQL Case Study: a retail warehouse and 24 business questions",
-  link: "https://rahman17309.github.io/work/sql-business-case-study.html",
-  day: 7, of: 7,
-  next: "Complete. Next week (21–27 Dec): revenue and demand forecasting, baseline vs ETS vs Prophet with backtesting",
+  project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
+  link: "https://github.com/Rahman17309",
+  day: 1, of: 7,
+  next: "Exploratory analysis: trend, weekday and payday patterns, festival lift by category, and how fast offers pay back",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-21", tag: "Forecasting · Day 1", title: "Before any forecast: sales are not demand, and a missing row is not a zero",
+    items: ["New project: Tamarind Lane, a fictional 12-store grocery chain. A seeded generator writes 11 extracts for Apr 2023 to Nov 2026 (855,030 POS rows) and an answer key with the true demand behind every empty shelf",
+            "24 logged cleaning rules in DuckDB SQL and 12 of 12 checks passed. The raw POS file overstates revenue by 23.7%, mostly one store sending paise for four weeks; after cleaning, all 13,363 store-days tie to the till. Only 27% of missing till rows mean nobody bought the item",
+            "Sales understate demand by 1.3% overall and 2.6% in the week before Diwali, because shelves empty when it is busy; the repair closes the overall gap to 0.01%. Backtest rules, holdout and metrics are written down before the first model"],
+    link: "https://github.com/Rahman17309",
+  },
   {
     date: "2026-12-20", tag: "Power BI · Supply chain", title: "Supply Chain & Inventory Dashboard shipped",
     items: ["Star schema with three facts at different grains (9,408 PO lines, 17,280 monthly model × warehouse snapshots, 12,689 shipments), 4 shared dimensions, a fiscal-year date table and 72 DAX measures",
