@@ -2,7 +2,7 @@
 // status: "building" marks the current project (shown in the banner with its progress).
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
-  link: "https://github.com/Rahman17309",
+  link: "https://github.com/Rahman17309/revenue-demand-forecasting",
   day: 1, of: 7,
   next: "Exploratory analysis: trend, weekday and payday patterns, festival lift by category, and how fast offers pay back",
 };
@@ -12,7 +12,7 @@ window.BUILD_LOG = [
     items: ["New project: Tamarind Lane, a fictional 12-store grocery chain. A seeded generator writes 11 extracts for Apr 2023 to Nov 2026 (855,030 POS rows) and an answer key with the true demand behind every empty shelf",
             "24 logged cleaning rules in DuckDB SQL and 12 of 12 checks passed. The raw POS file overstates revenue by 23.7%, mostly one store sending paise for four weeks; after cleaning, all 13,363 store-days tie to the till. Only 27% of missing till rows mean nobody bought the item",
             "Sales understate demand by 1.3% overall and 2.6% in the week before Diwali, because shelves empty when it is busy; the repair closes the overall gap to 0.01%. Backtest rules, holdout and metrics are written down before the first model"],
-    link: "https://github.com/Rahman17309",
+    link: "https://github.com/Rahman17309/revenue-demand-forecasting",
   },
   {
     date: "2026-12-20", tag: "Power BI · Supply chain", title: "Supply Chain & Inventory Dashboard shipped",
