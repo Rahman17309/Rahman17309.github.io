@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
   link: "https://github.com/Rahman17309/revenue-demand-forecasting",
-  day: 1, of: 7,
-  next: "Exploratory analysis: trend, weekday and payday patterns, festival lift by category, and how fast offers pay back",
+  day: 2, of: 7,
+  next: "SQL deep-dive: feature tables (days to festival, payday, offers known on each forecast date) and the rolling backtest splits in DuckDB",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-22", tag: "Forecasting · Day 2", title: "Exploratory analysis: most of the growth is new stores, and a fixed yearly season misses where festivals move",
+    items: ["The last 13 weeks are fenced off before any exploring, so nothing here is tuned on the holdout. Growth in the last 52 weeks was +18.8%, but 11.5 points came from new stores; like-for-like growth slowed from a 12.7% peak to 8.0%, and S06 fell 11.5% after a competitor opened. The revenue model will forecast sales per store-day",
+            "A fixed yearly shape (what \"same week last year\" assumes) leaves 72% of its squared error in the 31% of weeks in March-April and October-November, where Ugadi, Eid, Dussehra and Diwali move. Diwali lifts Snacks & Sweets 67% and Fruits & Vegetables 5%, so festivals go in by category and by days to the festival",
+            "Regressions per category with store x quarter effects and date-clustered errors, scored against the generator: payday week adds 24% to Staples and about 1% to fresh food. Elasticity fitted one category at a time was off by 0.44 on average; sharing the display effect across categories cut that to 0.13. Storable goods dip 9.6% the week after an offer"],
+    link: "https://github.com/Rahman17309/revenue-demand-forecasting",
+  },
   {
     date: "2026-12-21", tag: "Forecasting · Day 1", title: "Before any forecast: sales are not demand, and a missing row is not a zero",
     items: ["New project: Tamarind Lane, a fictional 12-store grocery chain. A seeded generator writes 11 extracts for Apr 2023 to Nov 2026 (855,030 POS rows) and an answer key with the true demand behind every empty shelf",
