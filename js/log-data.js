@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
   link: "https://github.com/Rahman17309/revenue-demand-forecasting",
-  day: 2, of: 7,
-  next: "SQL deep-dive: feature tables (days to festival, payday, offers known on each forecast date) and the rolling backtest splits in DuckDB",
+  day: 3, of: 7,
+  next: "Models on the rolling backtest: seasonal naive vs ETS vs Prophet for revenue, and a demand model that has to beat the 4-weekday mean, judged across all origins",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-23", tag: "Forecasting · Day 3", title: "SQL day: what each backtest forecast was allowed to know, and a tougher bar to beat",
+    items: ["Six DuckDB SQL files turn the marts into one row per backtest forecast (16 revenue origins x 13 weeks, 18 demand origins x 28 days x store x category, 54,880 rows), with every input as it stood on the Monday the forecast was made, picked with ASOF JOIN. 13 checks stop the build if any input is dated on or after its origin. Writing the plan as SQL also caught a bug in it: one way of counting history would have put the last demand windows inside the holdout",
+            "The biggest leak was not the target but the offers: a backtest on the final promotions calendar would have used 2,798 of 5,981 offer days (47%) that were not agreed yet. From 10 weeks ahead, no offer is known on any origin",
+            "Baselines scored with GROUPING SETS: same week last year gives 5.7% WAPE for company revenue (10.0% in festival weeks), but its error swings from 2.7% to 9.6% between origins. For store demand the last 4 same weekdays beat last year, 14.4% against 17.1%, in 17 of 18 origins, so that becomes the bar Thursday's models must beat"],
+    link: "https://github.com/Rahman17309/revenue-demand-forecasting",
+  },
   {
     date: "2026-12-22", tag: "Forecasting · Day 2", title: "Exploratory analysis: most of the growth is new stores, and a fixed yearly season misses where festivals move",
     items: ["The last 13 weeks are fenced off before any exploring, so nothing here is tuned on the holdout. Growth in the last 52 weeks was +18.8%, but 11.5 points came from new stores; like-for-like growth slowed from a 12.7% peak to 8.0%, and S06 fell 11.5% after a competitor opened. The revenue model will forecast sales per store-day",
