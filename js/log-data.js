@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
   link: "https://github.com/Rahman17309/revenue-demand-forecasting",
-  day: 3, of: 7,
-  next: "Models on the rolling backtest: seasonal naive vs ETS vs Prophet for revenue, and a demand model that has to beat the 4-weekday mean, judged across all origins",
+  day: 4, of: 7,
+  next: "A planning-cockpit dashboard: the 13-week revenue fan chart with its calibrated range, scenario sliders and a backtest-window scrubber",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-24", tag: "Forecasting · Day 4", title: "Models day: ETS wins revenue on a tie-break, Prophet wins store demand in every window",
+    items: ["Model settings and the winning rule were committed before the first fit. 36 revenue fits and 1,960 store-category demand fits on the rolling backtest, each seeing only what was known on its forecast date",
+            "Revenue: ETS 4.82% WAPE against 5.75% for same-week-last-year, better in 15 of 16 origins. Prophet passed too (4.79%) but tied ETS 8-8, so the simpler model stays. Store demand: Prophet 11.4% against 14.4% for the 4-weekday mean, better in all 18 origins and all 8 categories",
+            "ETS's own 80% range held in only 65% of backtest weeks, so the range is now sized from backtest errors. Holdout, scored once: ETS 4.9% vs 7.3%, calibrated range held in 11 of 13 weeks; the Diwali build-up week alone (-25.7%) is 57% of the error"],
+    link: "https://github.com/Rahman17309/revenue-demand-forecasting",
+  },
   {
     date: "2026-12-23", tag: "Forecasting · Day 3", title: "SQL day: what each backtest forecast was allowed to know, and a tougher bar to beat",
     items: ["Six DuckDB SQL files turn the marts into one row per backtest forecast (16 revenue origins x 13 weeks, 18 demand origins x 28 days x store x category, 54,880 rows), with every input as it stood on the Monday the forecast was made, picked with ASOF JOIN. 13 checks stop the build if any input is dated on or after its origin. Writing the plan as SQL also caught a bug in it: one way of counting history would have put the last demand windows inside the holdout",
