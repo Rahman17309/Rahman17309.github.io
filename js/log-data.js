@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
   link: "https://github.com/Rahman17309/revenue-demand-forecasting",
-  day: 4, of: 7,
-  next: "A planning-cockpit dashboard: the 13-week revenue fan chart with its calibrated range, scenario sliders and a backtest-window scrubber",
+  day: 5, of: 7,
+  next: "Rupee impact of planning with the forecast instead of copying last year (cash plan and store orders), recommendations and the case-study page",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-25", tag: "Forecasting · Day 5", title: "A planning cockpit: Rs 19.40 cr for the next 13 weeks, the range it can trust, and what to order",
+    items: ["One self-contained page in a dark cockpit style (Space Grotesk + Inter Tight, ECharts): the 13-week fan chart from 30 Nov 2026, with scenario sliders for like-for-like trade, closing a store, range level and a weekly cash floor that turns each week into a chance of falling short. A scrubber replays all 17 forecast dates against the actuals",
+            "Plan Rs 19.40 cr, 80% range Rs 18.38 to 20.03 cr from the 16 backtest quarters, and 4.1% below a copy of last year in all 13 weeks. Store demand is 5.9% under the last 28 days, which contained Diwali: Snacks & Sweets -17.8%, Beverages -13.0%",
+            "Sizing festival weeks from their own errors looked smarter but held in 9 of 13 holdout weeks against 11 for the pooled range, so it stays off. The page is written only after 14 tie-out checks, and a headless browser check (11 of 11) compares its numbers with the build"],
+    link: "https://rahman17309.github.io/work/forecast-cockpit-dashboard.html",
+  },
   {
     date: "2026-12-24", tag: "Forecasting · Day 4", title: "Models day: ETS wins revenue on a tie-break, Prophet wins store demand in every window",
     items: ["Model settings and the winning rule were committed before the first fit. 36 revenue fits and 1,960 store-category demand fits on the rolling backtest, each seeing only what was known on its forecast date",
