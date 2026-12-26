@@ -3,10 +3,17 @@
 window.BUILD_NOW = {
   project: "Revenue and Demand Forecasting for a grocery chain: baseline vs ETS vs Prophet",
   link: "https://github.com/Rahman17309/revenue-demand-forecasting",
-  day: 5, of: 7,
-  next: "Rupee impact of planning with the forecast instead of copying last year (cash plan and store orders), recommendations and the case-study page",
+  day: 6, of: 7,
+  next: "Final write-up, interview Q&A and a fresh-clone rebuild check, then the project card and results post",
 };
 window.BUILD_LOG = [
+  {
+    date: "2026-12-26", tag: "Forecasting · Day 6", title: "What the forecast is worth: Rs 35.9 lakh a year in the stores, and nothing in the cash buffer",
+    items: ["Compared at a matched service level, not WAPE: each method's order buffers are sized on the backtest to serve 97% of customers. Prophet then needs 10.1% spare stock, the last-4-weekdays rule 16.4% and copying last year 21.2%. On the holdout, with the buffers unchanged, Prophet still served 97.0%; the rule slipped to 95.4%",
+            "Valued with named assumptions, that is Rs 35.9 lakh a year against the rule (measured interval Rs 26.4 to 44.5 lakh from 1,000 origin resamples) and Rs 82.2 lakh against copying last year. 99.5% of it is milk, bread and vegetables, so perishables go first, through a six-store pilot that logs waste",
+            "The result that went against the model: on 13-week totals ETS is barely better than a copy of last year, so its 1-in-10 cash buffer is Rs 1.02 cr against Rs 0.83 cr, and the report claims no cash saving. Right now the old rule would buy Rs 75.2 lakh more stock for the four weeks after Diwali. 15 tie-out checks, a five-action report and the case study page"],
+    link: "https://rahman17309.github.io/work/revenue-demand-forecasting.html",
+  },
   {
     date: "2026-12-25", tag: "Forecasting · Day 5", title: "A planning cockpit: Rs 19.40 cr for the next 13 weeks, the range it can trust, and what to order",
     items: ["One self-contained page in a dark cockpit style (Space Grotesk + Inter Tight, ECharts): the 13-week fan chart from 30 Nov 2026, with scenario sliders for like-for-like trade, closing a store, range level and a weekly cash floor that turns each week into a chance of falling short. A scrubber replays all 17 forecast dates against the actuals",
